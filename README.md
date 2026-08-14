@@ -23,3 +23,13 @@ problem with vector embedding search is it sometimes provides improper responses
 BM25 flow :
 
 <img width="1711" height="844" alt="{2976A718-0147-4670-9416-91165A8985EA}" src="https://github.com/user-attachments/assets/668aec62-020f-4123-aa32-cb78f2908cf0" />
+
+
+combining both Semantic search and BM25 lexical search : 
+
+<img width="1492" height="766" alt="{0708C38D-F316-4CD0-B0D6-EB8980009935}" src="https://github.com/user-attachments/assets/02f2b0f4-a79e-4b12-a9f2-167b4241bf90" />
+
+<img width="1641" height="821" alt="{DBB8AF71-093C-47F6-9470-A69576DA384C}" src="https://github.com/user-attachments/assets/0a704fa5-f0b8-4a54-932b-f0c4320198c3" />
+<img width="1632" height="881" alt="{BA9B4812-58E1-48E8-9778-93322F0C8B0D}" src="https://github.com/user-attachments/assets/3771cb01-d27d-4433-adf1-563446c55484" />
+<img width="1651" height="639" alt="{AB525976-F530-4641-A58B-6EA32554A8EC}" src="https://github.com/user-attachments/assets/f19fdf74-110d-4ee3-8aa4-058b3da83f1c" />
+<img width="1686" height="684" alt="{5936EA09-462B-4F27-83FA-3BCCFCDE2DC3}" src="https://github.com/user-attachments/assets/34603b29-19b8-4c5e-b6c4-5cdaec4b83c6" />
